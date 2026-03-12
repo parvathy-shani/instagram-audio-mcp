@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+env/
+
+# Downloads folder (don't upload personal audio files)
+downloads/
+.m4a
+
+# Mac
+.DS_Store
+
+# Claude config (contains your local paths)
+claude_desktop_config.json
+
+credentials.json
+mycreds.txt
